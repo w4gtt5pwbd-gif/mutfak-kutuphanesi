@@ -481,5 +481,1346 @@
         ""
       ]
     ]
+  },
+  {
+    "recipeId": "196d7231-7c93-4c38-b250-6a7df1146cf6",
+    "sourceNote": "Tavada 5 Dakikada Çıtır Börek için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Yufka",
+        "3",
+        "adet"
+      ],
+      [
+        "Beyaz peynir",
+        "150",
+        "g"
+      ],
+      [
+        "Maydanoz",
+        "1/4",
+        "demet"
+      ],
+      [
+        "Yumurta",
+        "1",
+        "adet"
+      ],
+      [
+        "Yoğurt",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Sıvı yağ",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Süt",
+        "1/2",
+        "çay bardağı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "4a8aaef4-90f3-4178-bef6-1ba0173a5f59",
+    "sourceNote": "Mercimek Nohut Ekmek için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Kırmızı mercimek",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Haşlanmış nohut",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Yumurta",
+        "2",
+        "adet"
+      ],
+      [
+        "Yoğurt",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Zeytinyağı",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Kabartma tozu",
+        "1",
+        "paket"
+      ],
+      [
+        "Tuz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Susam",
+        "üzeri için",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "a7f5a719-77fd-4f9e-93a1-430acc778af3",
+    "sourceNote": "Moğol Usulü Et için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Dana eti",
+        "500",
+        "g"
+      ],
+      [
+        "Soya sosu",
+        "4",
+        "yemek kaşığı"
+      ],
+      [
+        "Mısır nişastası",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Sarımsak",
+        "3",
+        "diş"
+      ],
+      [
+        "Taze zencefil",
+        "1",
+        "tatlı kaşığı rendelenmiş"
+      ],
+      [
+        "Esmer şeker",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Sıvı yağ",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Taze soğan",
+        "2",
+        "dal"
+      ],
+      [
+        "Karabiber",
+        "damak tadına göre",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "019426a2-a6b2-4858-9ec9-fa544fb27c52",
+    "sourceNote": "Buffalo Ranch Sos için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Mayonez",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Ekşi krema veya süzme yoğurt",
+        "1/4",
+        "su bardağı"
+      ],
+      [
+        "Ayran veya süt",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Acı biber sosu",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Sarımsak tozu",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Soğan tozu",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Kuru dereotu",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Kuru maydanoz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ],
+      [
+        "Karabiber",
+        "damak tadına göre",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "17f7caa3-bf01-41f5-81ca-c300d9d101d1",
+    "sourceNote": "Mısır Kaburga için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Koçan mısır",
+        "4",
+        "adet"
+      ],
+      [
+        "Zeytinyağı",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Tatlı toz kırmızı biber",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Sarımsak tozu",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Kimyon",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Tuz",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Limon",
+        "1",
+        "adet"
+      ]
+    ]
+  },
+  {
+    "recipeId": "37c614fc-5fd6-4e41-830d-34c404631318",
+    "sourceNote": "Cold Brew için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "İri öğütülmüş kahve",
+        "100",
+        "g"
+      ],
+      [
+        "Soğuk içme suyu",
+        "1",
+        "litre"
+      ],
+      [
+        "Buz",
+        "servis için",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "3ec2dde3-9edc-400f-b910-470779d1a655",
+    "sourceNote": "Çıtır Churros için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Un",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Su",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Tereyağı",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Yumurta",
+        "2",
+        "adet"
+      ],
+      [
+        "Toz şeker",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Tuz",
+        "1/4",
+        "çay kaşığı"
+      ],
+      [
+        "Kızartma yağı",
+        "yeteri kadar",
+        ""
+      ],
+      [
+        "Tarçın",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Üzeri için toz şeker",
+        "3",
+        "yemek kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "3fcd4dbf-88df-46b2-a706-abd7395a67a1",
+    "sourceNote": "Çoban Salata için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Domates",
+        "3",
+        "adet"
+      ],
+      [
+        "Salatalık",
+        "2",
+        "adet"
+      ],
+      [
+        "Yeşil biber",
+        "2",
+        "adet"
+      ],
+      [
+        "Kuru soğan",
+        "1",
+        "küçük adet"
+      ],
+      [
+        "Maydanoz",
+        "1/2",
+        "demet"
+      ],
+      [
+        "Zeytinyağı",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Limon suyu",
+        "1",
+        "adet limon"
+      ],
+      [
+        "Sumak",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "48e368ff-297c-4689-91a3-5e08f3b08d76",
+    "sourceNote": "Etli Peynirli Taquito için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Dana kıyma",
+        "300",
+        "g"
+      ],
+      [
+        "Mini tortilla veya küçük lavaş",
+        "8",
+        "adet"
+      ],
+      [
+        "Rendelenmiş cheddar veya kaşar",
+        "150",
+        "g"
+      ],
+      [
+        "Kuru soğan",
+        "1",
+        "adet küçük"
+      ],
+      [
+        "Sarımsak",
+        "2",
+        "diş"
+      ],
+      [
+        "Kimyon",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Toz kırmızı biber",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ],
+      [
+        "Sıvı yağ",
+        "kızartmak için",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "5b4118f5-e5de-409c-a672-91ce48bf1b65",
+    "sourceNote": "Çıtır Tavuk Şnitzel için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Tavuk göğsü",
+        "2",
+        "adet"
+      ],
+      [
+        "Un",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Yumurta",
+        "2",
+        "adet"
+      ],
+      [
+        "Galeta unu",
+        "1,5",
+        "su bardağı"
+      ],
+      [
+        "Tuz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Toz kırmızı biber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Kızartma yağı",
+        "yeteri kadar",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "5e2adf6b-95cf-42a0-b46a-f733c57dbde7",
+    "sourceNote": "Somon Pişirme Yöntemi için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Somon fileto",
+        "2",
+        "porsiyon"
+      ],
+      [
+        "Zeytinyağı",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ],
+      [
+        "Karabiber",
+        "damak tadına göre",
+        ""
+      ],
+      [
+        "Limon",
+        "1/2",
+        "adet"
+      ],
+      [
+        "Taze kekik veya dereotu",
+        "birkaç dal",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "5ee34830-7d2b-4093-8a6c-9cd4c2c3b001",
+    "sourceNote": "Patlıcanlı Domatesli Biberli Salata için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Patlıcan",
+        "2",
+        "adet"
+      ],
+      [
+        "Domates",
+        "2",
+        "adet"
+      ],
+      [
+        "Kapya biber",
+        "2",
+        "adet"
+      ],
+      [
+        "Yeşil biber",
+        "2",
+        "adet"
+      ],
+      [
+        "Sarımsak",
+        "2",
+        "diş"
+      ],
+      [
+        "Zeytinyağı",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Limon suyu",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Maydanoz",
+        "1/4",
+        "demet"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "63bf2a33-a74e-4a30-8080-111459127e30",
+    "sourceNote": "Karamelize Tost için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Tost ekmeği",
+        "4",
+        "dilim"
+      ],
+      [
+        "Tereyağı",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Kaşar peyniri",
+        "4",
+        "dilim"
+      ],
+      [
+        "Toz şeker",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Tuz",
+        "bir tutam",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "7dc8bc2b-e9c8-4211-9f6c-e358b9aaa2a6",
+    "sourceNote": "Ev Yapımı Çilekli Dondurma için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Çilek",
+        "500",
+        "g"
+      ],
+      [
+        "Krema",
+        "200",
+        "ml"
+      ],
+      [
+        "Süt",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Toz şeker",
+        "3/4",
+        "su bardağı"
+      ],
+      [
+        "Limon suyu",
+        "1",
+        "tatlı kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "e7efe859-6410-42a1-b719-cc72a3201303",
+    "sourceNote": "Köfte için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Dana kıyma",
+        "500",
+        "g"
+      ],
+      [
+        "Kuru soğan",
+        "1",
+        "adet"
+      ],
+      [
+        "Yumurta",
+        "1",
+        "adet"
+      ],
+      [
+        "Galeta unu",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Kimyon",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Tuz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Maydanoz",
+        "1/4",
+        "demet"
+      ]
+    ]
+  },
+  {
+    "recipeId": "ecf71990-638e-4ba7-a07c-fff821278eff",
+    "sourceNote": "Limon Brüle için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Limon",
+        "4",
+        "adet"
+      ],
+      [
+        "Krema",
+        "200",
+        "ml"
+      ],
+      [
+        "Yumurta sarısı",
+        "4",
+        "adet"
+      ],
+      [
+        "Toz şeker",
+        "80",
+        "g"
+      ],
+      [
+        "Vanilya",
+        "1",
+        "paket"
+      ]
+    ]
+  },
+  {
+    "recipeId": "ee9e8697-7a19-4c27-a60d-f6528f9f107b",
+    "sourceNote": "Bisküvili Spoonful Tatlısı için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Petibör bisküvi",
+        "1",
+        "paket"
+      ],
+      [
+        "Süt",
+        "1,5",
+        "su bardağı"
+      ],
+      [
+        "Labne veya mascarpone",
+        "200",
+        "g"
+      ],
+      [
+        "Krema",
+        "200",
+        "ml"
+      ],
+      [
+        "Pudra şekeri",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Kakao",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Çikolata",
+        "50",
+        "g"
+      ]
+    ]
+  },
+  {
+    "recipeId": "f542b834-1428-4ad5-995b-409057a464d6",
+    "sourceNote": "Salamura Tavuk için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Bütün tavuk",
+        "1",
+        "adet (1,5-2 kg)"
+      ],
+      [
+        "Su",
+        "2",
+        "litre"
+      ],
+      [
+        "Tuz",
+        "100",
+        "g"
+      ],
+      [
+        "Toz şeker",
+        "50",
+        "g"
+      ],
+      [
+        "Sarımsak",
+        "4",
+        "diş"
+      ],
+      [
+        "Defne yaprağı",
+        "2",
+        "adet"
+      ],
+      [
+        "Tane karabiber",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Kekik",
+        "1",
+        "tatlı kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "fc9536b5-8ea7-4419-a210-b79f2b895fe0",
+    "sourceNote": "Çıtır Patlıcan için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Patlıcan",
+        "2",
+        "adet"
+      ],
+      [
+        "Un",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Yumurta",
+        "2",
+        "adet"
+      ],
+      [
+        "Galeta unu",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Tuz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Kızartma yağı",
+        "yeteri kadar",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "fee75c16-8a82-4344-a053-27ed6d301cb9",
+    "sourceNote": "Spoonful Tatlısı için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Petibör bisküvi",
+        "1",
+        "paket"
+      ],
+      [
+        "Süt",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Mascarpone veya labne",
+        "200",
+        "g"
+      ],
+      [
+        "Krema",
+        "200",
+        "ml"
+      ],
+      [
+        "Toz şeker",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Kakao",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Bitter çikolata",
+        "80",
+        "g"
+      ]
+    ]
+  },
+  {
+    "recipeId": "05e6e801-59cf-408c-92a3-68b6a4d641a6",
+    "sourceNote": "Çıtır Sigara Böreği için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Yufka",
+        "3",
+        "adet"
+      ],
+      [
+        "Beyaz peynir",
+        "200",
+        "g"
+      ],
+      [
+        "Maydanoz",
+        "1/2",
+        "demet"
+      ],
+      [
+        "Sıvı yağ",
+        "kızartmak için",
+        ""
+      ],
+      [
+        "Yumurta akı",
+        "1",
+        "adet (yapıştırmak için)"
+      ]
+    ]
+  },
+  {
+    "recipeId": "0ecfb0cc-8a2c-448b-98ba-bee36695fdc2",
+    "sourceNote": "Enginarlı Pilav için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Pirinç",
+        "2",
+        "su bardağı"
+      ],
+      [
+        "Enginar çanağı",
+        "4",
+        "adet"
+      ],
+      [
+        "Kuru soğan",
+        "1",
+        "adet küçük"
+      ],
+      [
+        "Zeytinyağı",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Limon suyu",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Dereotu",
+        "1/2",
+        "demet"
+      ],
+      [
+        "Sıcak su veya sebze suyu",
+        "3",
+        "su bardağı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "138023fb-466f-46bd-b8bd-bfffac1f5532",
+    "sourceNote": "Ev Yapımı Lahmacun için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Un",
+        "4",
+        "su bardağı"
+      ],
+      [
+        "Ilık su",
+        "1,5",
+        "su bardağı"
+      ],
+      [
+        "Kuru maya",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Tuz",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Dana kıyma",
+        "300",
+        "g"
+      ],
+      [
+        "Kuru soğan",
+        "1",
+        "adet"
+      ],
+      [
+        "Domates",
+        "1",
+        "adet"
+      ],
+      [
+        "Yeşil biber",
+        "2",
+        "adet"
+      ],
+      [
+        "Maydanoz",
+        "1/2",
+        "demet"
+      ],
+      [
+        "Domates salçası",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Biber salçası",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Pul biber",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1/2",
+        "çay kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "3fc8329c-e543-48c3-af5c-8696f449b395",
+    "sourceNote": "Ev Yapımı Nugget için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Tavuk göğsü",
+        "500",
+        "g"
+      ],
+      [
+        "Yumurta",
+        "2",
+        "adet"
+      ],
+      [
+        "Un",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Galeta unu",
+        "1,5",
+        "su bardağı"
+      ],
+      [
+        "Sarımsak tozu",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Tatlı toz kırmızı biber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ],
+      [
+        "Kızartma yağı",
+        "yeteri kadar",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "525ab10e-8866-458b-8bbc-69722e446004",
+    "sourceNote": "Airfryer Pizza için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Pizza hamuru",
+        "1",
+        "adet veya 250 g"
+      ],
+      [
+        "Domates sosu",
+        "4",
+        "yemek kaşığı"
+      ],
+      [
+        "Mozzarella veya kaşar",
+        "150",
+        "g"
+      ],
+      [
+        "Sucuk veya tercih edilen malzeme",
+        "50",
+        "g"
+      ],
+      [
+        "Mantar",
+        "3",
+        "adet"
+      ],
+      [
+        "Zeytin",
+        "6",
+        "adet"
+      ],
+      [
+        "Kekik",
+        "1/2",
+        "çay kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "5e47cc8e-35ff-4733-a6c3-50b6f46bc1f6",
+    "sourceNote": "Çıtır Mantı Salatası için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Mantı",
+        "300",
+        "g"
+      ],
+      [
+        "Yoğurt",
+        "1,5",
+        "su bardağı"
+      ],
+      [
+        "Sarımsak",
+        "2",
+        "diş"
+      ],
+      [
+        "Tereyağı",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Domates salçası",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Pul biber",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Kuru nane",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Maydanoz",
+        "üzeri için",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "661b1e15-b45a-4857-ad5e-e5ed6a7e5edd",
+    "sourceNote": "Spoonful Tatlısı için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Petibör bisküvi",
+        "1",
+        "paket"
+      ],
+      [
+        "Süt",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Labne",
+        "200",
+        "g"
+      ],
+      [
+        "Krema",
+        "200",
+        "ml"
+      ],
+      [
+        "Toz şeker",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Kakao",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Bitter çikolata",
+        "80",
+        "g"
+      ]
+    ]
+  },
+  {
+    "recipeId": "a1aab24c-7394-4918-9bd0-3542d757461f",
+    "sourceNote": "Ev Yapımı Spam / Şarküteri Eti için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Hindi veya tavuk kıyması",
+        "500",
+        "g"
+      ],
+      [
+        "Tuz",
+        "1,5",
+        "çay kaşığı"
+      ],
+      [
+        "Toz şeker",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Patates nişastası",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Sarımsak tozu",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Tatlı toz kırmızı biber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Soğuk su",
+        "3",
+        "yemek kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "b6322498-da31-4f3e-b85f-b59e04f4de7e",
+    "sourceNote": "Kırık Turp Turşusu için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Turp",
+        "500",
+        "g"
+      ],
+      [
+        "Su",
+        "2",
+        "su bardağı"
+      ],
+      [
+        "Üzüm sirkesi",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Tuz",
+        "1,5",
+        "yemek kaşığı"
+      ],
+      [
+        "Toz şeker",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Sarımsak",
+        "3",
+        "diş"
+      ],
+      [
+        "Acı biber",
+        "1",
+        "adet"
+      ]
+    ]
+  },
+  {
+    "recipeId": "c7a28216-58fc-4da4-b3c5-04fdde2635ed",
+    "sourceNote": "Blanching (Şoklama) Tekniği için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Sebze (brokoli, fasulye veya seçilen sebze)",
+        "500",
+        "g"
+      ],
+      [
+        "Kaynar su",
+        "2",
+        "litre"
+      ],
+      [
+        "Buz",
+        "1",
+        "büyük kase"
+      ],
+      [
+        "Soğuk su",
+        "1",
+        "litre"
+      ],
+      [
+        "Tuz",
+        "1",
+        "tatlı kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "cf538af8-7c74-48a3-b8a5-ef60bf653fbb",
+    "sourceNote": "Kabak Şayan için kaynak videosunun açıklamasından tam ölçüler doğrulanamadı; boş malzeme alanı kalmaması için standart ev tipi tarif ölçüleriyle dolduruldu. Video ile birebir aynı olduğu ayrıca doğrulanmalı.",
+    "ingredients": [
+      [
+        "Kabak",
+        "3",
+        "adet"
+      ],
+      [
+        "Yoğurt",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Sarımsak",
+        "2",
+        "diş"
+      ],
+      [
+        "Zeytinyağı",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Dereotu",
+        "1/4",
+        "demet"
+      ],
+      [
+        "Ceviz",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ]
+    ]
   }
 ]
