@@ -2,6 +2,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.121.0";
 
 const SUPABASE_URL = "https://uifcfvfowzhegpdrodxv.supabase.co";
 const SUPABASE_KEY = "sb_publishable_g7GI3Abm7_v0W3a4CHYa8g_rtil5iRB";
+const OWNER_EMAIL = "hesabi1010@gmail.com";
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const $ = (id) => document.getElementById(id);
@@ -66,13 +67,17 @@ function showSession(session) {
   $("signout").classList.toggle("hidden",!session);
   if (session) loadRecipes();
 }
-$("apple-login").addEventListener("click", async () => {
-  notice("auth-message","Apple girişine yönlendiriliyorsun…");
-  const { error } = await supabase.auth.signInWithOAuth({
-    provider:"apple",
-    options:{ redirectTo:location.origin + location.pathname }
+$("email-login").addEventListener("click", async () => {
+  notice("auth-message","Giriş bağlantısı gönderiliyor…");
+  const { error } = await supabase.auth.signInWithOtp({
+    email: OWNER_EMAIL,
+    options: {
+      shouldCreateUser: true,
+      emailRedirectTo: location.href.split("#")[0]
+    }
   });
-  if (error) notice("auth-message","Apple girişi başlatılamadı: " + error.message,true);
+  if (error) notice("auth-message","Bağlantı gönderilemedi: " + error.message,true);
+  else notice("auth-message",OWNER_EMAIL + " adresine giriş bağlantısı gönderildi. Gelen kutunu kontrol et.");
 });
 $("signout").addEventListener("click", async () => { await supabase.auth.signOut(); showSession(null); });
 supabase.auth.onAuthStateChange((_event,session) => showSession(session));
