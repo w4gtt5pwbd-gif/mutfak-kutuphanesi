@@ -1,29 +1,32 @@
 # Mutfak Kütüphanesi
 
-iPad-first installable web app for the recipe archive. Recipe records remain in Supabase; this repository contains only public app code.
+Railway üzerinde çalışan, iPad öncelikli kişisel tarif arşivi.
 
-## Current backend
-- Supabase project: `uifcfvfowzhegpdrodxv`
-- URL: `https://uifcfvfowzhegpdrodxv.supabase.co`
-- Frontend uses the public publishable key only. Never add a service-role or secret key here.
+## Altyapı
+- Uygulama: Railway web servisi
+- Veritabanı: Railway PostgreSQL
+- Arayüz: ilk Floot sürümünün koyu editoryal görünümü ve temel akışları
+- Kalıcı kayıtlar: tarifler, malzemeler, yapılış adımları ve haftalık menü Railway PostgreSQL'de tutulur.
+- Floot çalışma zamanı uygulamanın çalışması için gerekli değildir.
 
-## Important setup still required
-1. In Supabase Auth URL Configuration, add the deployed GitHub Pages URL to Site URL and Redirect URLs.
-2. Keep sign-ups disabled / invite-only. The app uses existing-user email magic-link sign-in (`shouldCreateUser: false`).
-3. Configure least-privilege RLS policies for the four migrated tables. Do not make the recipe tables publicly writable. The app will show a permission error until the approved account's access policies and table grants are configured.
-4. In GitHub, check Settings → Pages and confirm the workflow deployment is enabled.
+## Taşınan arşiv
+- 168 tarif
+- 682 malzeme kaydı
+- 385 yapılış adımı
+- 4 haftalık menü kaydı
 
-## Tables
-- recipes
-- recipe_ingredients
-- recipe_steps
-- meal_plan_items
+İlk veri aktarım dosyası `data/seed.json` içindedir. Sunucu ilk açılışta Railway veritabanı boşsa bu verileri aktarır. Sonraki açılışlarda mevcut kayıtlar korunur.
 
-## Limitations in this first scaffold
-- YouTube thumbnails are inferred from the video URL.
-- Instagram and Telegram metadata/image extraction is not yet implemented.
-- Add-by-link currently saves the link and the entered title; ingredient/step parsing is a follow-up task.
-- The iOS share sheet does not reliably support PWA web share targets. A dedicated iOS Shortcut/share action may be needed for direct share-sheet import.
+## Özellikler
+- Tarif arşivi, arama, kategori ve etiket filtreleri
+- Tarif ekleme, düzenleme, silme ve favoriler
+- YouTube, Instagram, TikTok ve web bağlantısı kaydetme
+- Tarif fotoğrafı ve kaynak bağlantısı
+- Haftalık menü planlama
+- Menüden otomatik alışveriş listesi
+- iPad ana ekranına eklenebilir PWA ve paylaşım bağlantısı desteği
 
-## Deploy
-GitHub Actions deploys the static app to GitHub Pages on each push to `main`. Enable Pages with **GitHub Actions** as the build source if GitHub has not enabled it automatically.
+Bağlantıdan malzeme veya yapılış bilgisi alınamazsa kaynak bağlantısı, başlık ve görsel yedeği kaydedilir; tarif içeriği uydurulmaz.
+
+## Yayın
+`main` dalına yapılan commit'ler Railway servisine dağıtılır. Uygulama `npm start` ile, derleme ise `npm run build` ile çalışır.
