@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Kişisel tarif arşivin">
+  <title>Mutfak Kütüphanesi</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div><div class="eyebrow">KİŞİSEL TARİF ARŞİVİ</div><h1>Mutfak Kütüphanesi</h1></div>
+    <button id="signout" class="quiet hidden">Çıkış</button>
+  </header>
+
+  <main>
+    <section id="auth" class="auth-panel">
+      <h2>Kütüphanene giriş yap</h2>
+      <p>Tariflerine güvenli erişim için e-posta adresine giriş bağlantısı gönderelim.</p>
+      <form id="login-form">
+        <label for="email">E-posta adresin</label>
+        <input id="email" type="email" autocomplete="email" placeholder="ornek@mail.com" required>
+        <button class="primary full" type="submit">Giriş bağlantısı gönder</button>
+      </form>
+      <p id="auth-message" class="message" role="status"></p>
+    </section>
+
+    <section id="library" class="hidden">
+      <div class="welcome-row">
+        <div><div class="eyebrow">ARŞİVİN</div><h2 id="recipe-count">Tariflerin</h2></div>
+        <button id="add-open" class="primary add-button">＋ Tarif Ekle</button>
+      </div>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Tarif ara…" aria-label="Tarif ara">
+        <select id="category" aria-label="Kategori">
+          <option value="">Tüm kategoriler</option>
+          <option>Et yemeği</option><option>Tavuk</option><option>Salata</option>
+          <option>Çorba</option><option>Tatlı</option><option>Vegan</option><option>Sağlıklı</option><option>Diğer</option>
+        </select>
+      </div>
+      <p id="status" class="message" role="status"></p>
+      <div id="recipes" class="recipe-grid"></div>
+    </section>
+  </main>
+
+  <dialog id="add-dialog">
+    <form id="add-form" class="dialog-form">
+      <div class="dialog-head"><div><div class="eyebrow">YENİ KAYIT</div><h2>Tarif Ekle</h2></div><button type="button" class="close" id="add-close" aria-label="Kapat">×</button></div>
+      <label for="recipe-url">Tarif bağlantısı</label>
+      <input id="recipe-url" type="url" placeholder="YouTube, Instagram veya başka bir bağlantı" required>
+      <label for="recipe-title">Tarif adı</label>
+      <input id="recipe-title" placeholder="Örn. Fırında sebzeli tavuk" required>
+      <label for="recipe-category">Kategori</label>
+      <select id="recipe-category"><option>Diğer</option><option>Et yemeği</option><option>Tavuk</option><option>Salata</option><option>Çorba</option><option>Tatlı</option><option>Vegan</option><option>Sağlıklı</option></select>
+      <label for="recipe-image">Görsel bağlantısı (varsa)</label>
+      <input id="recipe-image" type="url" placeholder="Görsel URL'si">
+      <label for="recipe-notes">Not (isteğe bağlı)</label>
+      <textarea id="recipe-notes" rows="3" placeholder="Kısa notların…"></textarea>
+      <button class="primary full" type="submit">Kütüphaneye kaydet</button>
+      <p id="add-message" class="message" role="status"></p>
+    </form>
+  </dialog>
+
+  <dialog id="detail-dialog"><div id="detail-content"></div></dialog>
+  <footer>Tariflerin Supabase hesabında saklanır.</footer>
+</body>
+</html>
