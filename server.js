@@ -206,7 +206,7 @@ app.post("/api/meal-plan",async(req,res)=>{
   }catch(e){res.status(400).json({error:e.message||"Menü güncellenemedi."});}
 });
 function decodeHtml(s=""){return s.replace(/&amp;/g,"&").replace(/&#x27;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,"<").replace(/&gt;/g,">");}
-function meta(html,key){const tags=html.match(/<meta\\b[^>]*>/gi)||[];for(const tag of tags){const name=tag.match(/(?:property|name)=["']([^"']+)["']/i)?.[1];if(name===key)return decodeHtml(tag.match(/content=["']([^"']*)["']/i)?.[1]||"");}return "";}
+function meta(html,key){const tags=html.match(/<meta\b[^>]*>/gi)||[];for(const tag of tags){const name=tag.match(/(?:property|name)=["']([^"']+)["']/i)?.[1];if(name===key)return decodeHtml(tag.match(/content=["']([^"']*)["']/i)?.[1]||"");}return "";}
 app.post("/api/import",async(req,res)=>{
   const url=String(req.body?.url||"").trim();if(!/^https?:\/\//i.test(url))return res.status(400).json({error:"Geçerli bir bağlantı gir."});
   let title="",description="",imageUrl="",platform="Web";
