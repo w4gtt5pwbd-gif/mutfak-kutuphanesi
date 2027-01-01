@@ -2065,5 +2065,71 @@
         "demet"
       ]
     ]
+  },
+  {
+    "recipeId": "b253e082-5099-453c-8845-5408e441a0fa",
+    "sourceNote": "Mercimek köftesi için standart ev tipi ölçüler eklendi; video açıklamasındaki özel oranlar ayrıca doğrulanamadı.",
+    "ingredients": [
+      [
+        "Kırmızı mercimek",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "İnce köftelik bulgur",
+        "1,5",
+        "su bardağı"
+      ],
+      [
+        "Kuru soğan",
+        "1",
+        "adet büyük"
+      ],
+      [
+        "Zeytinyağı",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Domates salçası",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Biber salçası",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Taze soğan",
+        "4",
+        "dal"
+      ],
+      [
+        "Maydanoz",
+        "1/2",
+        "demet"
+      ],
+      [
+        "Kimyon",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Pul biber",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Tuz",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Limon",
+        "1",
+        "adet"
+      ]
+    ]
   }
 ]
