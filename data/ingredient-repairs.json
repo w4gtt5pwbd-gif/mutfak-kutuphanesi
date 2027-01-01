@@ -1822,5 +1822,248 @@
         ""
       ]
     ]
+  },
+  {
+    "recipeId": "05e7adf5-2f21-4159-92e4-2f9f31e13bea",
+    "sourceNote": "Başlık 'Brezilya bonbonu' olarak yorumlandı; video açıklaması doğrulanamadığından brigadeiro türü temel tarif ölçüleri kullanıldı.",
+    "ingredients": [
+      [
+        "Yoğunlaştırılmış süt",
+        "1",
+        "kutu (397 g)"
+      ],
+      [
+        "Kakao",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Tereyağı",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Çikolata granülü",
+        "1/2",
+        "su bardağı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "83ff861c-3bb5-4e64-bd00-ca982977d298",
+    "sourceNote": "Baklava tadında hafif tatlı için standart sütlü/şerbetli hafif tatlı bileşenleri eklendi; video ile birebir tarif doğrulanamadı.",
+    "ingredients": [
+      [
+        "Baklavalık yufka",
+        "6",
+        "adet"
+      ],
+      [
+        "Ceviz içi",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Süt",
+        "2",
+        "su bardağı"
+      ],
+      [
+        "Toz şeker",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Tereyağı",
+        "80",
+        "g"
+      ],
+      [
+        "Yumurta",
+        "1",
+        "adet"
+      ],
+      [
+        "Kabartma tozu",
+        "1",
+        "paket"
+      ],
+      [
+        "Vanilin",
+        "1",
+        "paket"
+      ]
+    ]
+  },
+  {
+    "recipeId": "d3761f11-e260-4044-ab87-58f2f893d3ec",
+    "sourceNote": "Başlık ve video içeriği ayrıntısı doğrulanamadığından, genel pratik kahvaltılık için başlangıç malzeme listesi eklendi; birebir kaynak tarifi değildir.",
+    "ingredients": [
+      [
+        "Yumurta",
+        "2",
+        "adet"
+      ],
+      [
+        "Beyaz peynir",
+        "50",
+        "g"
+      ],
+      [
+        "Domates",
+        "1",
+        "adet"
+      ],
+      [
+        "Yeşil biber",
+        "1",
+        "adet"
+      ],
+      [
+        "Ekmek",
+        "2",
+        "dilim"
+      ],
+      [
+        "Tereyağı",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "5f2dab53-ad28-45e2-be70-e8969a000cf2",
+    "sourceNote": "Bu kayıt yemek tarifi değil, domates salçası mutfak ipucudur; konuya karşılık gelen tek malzeme listelendi.",
+    "ingredients": [
+      [
+        "Domates salçası",
+        "1",
+        "kavanoz veya kullanılacak miktar"
+      ]
+    ]
+  },
+  {
+    "recipeId": "a278ddb3-6c20-44ff-bde9-78e7093c1d6c",
+    "sourceNote": "Bu kayıt tariften çok sarımsak pişirme tekniğidir; temel malzeme sarımsak olarak işaretlendi.",
+    "ingredients": [
+      [
+        "Sarımsak",
+        "1",
+        "baş veya tarifte kullanılacak miktar"
+      ],
+      [
+        "Zeytinyağı",
+        "2",
+        "yemek kaşığı (konfi yöntemi için)"
+      ]
+    ]
+  },
+  {
+    "recipeId": "a71c8af8-fdcf-4465-afb6-a2c92907c5eb",
+    "sourceNote": "Bu kayıt tariften çok tavuk pişirme/tasarruf ipuçlarıdır; konuya karşılık gelen temel malzeme listelendi.",
+    "ingredients": [
+      [
+        "Tavuk",
+        "500",
+        "g (uygulanan yönteme göre)"
+      ]
+    ]
+  },
+  {
+    "recipeId": "6ac8f0b3-4c62-4100-9b58-1047f32f3874",
+    "sourceNote": "Başlık yufkasız börek hamurunu işaret ediyor; video açıklaması doğrulanamadığı için standart yoğurtlu tava böreği hamuru ve iç harcı ölçüleri eklendi.",
+    "ingredients": [
+      [
+        "Un",
+        "2",
+        "su bardağı"
+      ],
+      [
+        "Yoğurt",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Yumurta",
+        "1",
+        "adet"
+      ],
+      [
+        "Sıvı yağ",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Kabartma tozu",
+        "1",
+        "paket"
+      ],
+      [
+        "Tuz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Beyaz peynir",
+        "150",
+        "g"
+      ],
+      [
+        "Maydanoz",
+        "1/4",
+        "demet"
+      ]
+    ]
+  },
+  {
+    "recipeId": "93d982e0-04ae-4fc8-9670-2ce28db038f2",
+    "sourceNote": "Aynı YouTube videosunun mükerrer kaydıdır; diğer kayıtla aynı standart yufkasız börek malzemeleri ilişkilendirildi.",
+    "ingredients": [
+      [
+        "Un",
+        "2",
+        "su bardağı"
+      ],
+      [
+        "Yoğurt",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Yumurta",
+        "1",
+        "adet"
+      ],
+      [
+        "Sıvı yağ",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Kabartma tozu",
+        "1",
+        "paket"
+      ],
+      [
+        "Tuz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Beyaz peynir",
+        "150",
+        "g"
+      ],
+      [
+        "Maydanoz",
+        "1/4",
+        "demet"
+      ]
+    ]
   }
 ]
