@@ -145,7 +145,7 @@ function mapRecipe(r) {
   return {id:r.id,title:r.title,description:r.description,category:r.category,tags:Array.isArray(r.tags)?r.tags:[],imageUrl:r.image_url||"",sourceUrl:r.source_url||"",prepMinutes:r.prep_minutes,cookMinutes:r.cook_minutes,servings:r.servings,sourcePlatform:r.source_platform,mediaType:r.media_type,isFavorite:r.is_favorite,notes:r.notes||"",ingredients:r.ingredients||[],steps:r.steps||[]};
 }
 app.get("/api/health",async(_req,res)=>{
-  try { const q=await pool.query("SELECT (SELECT count(*) FROM recipes)::int AS recipes,(SELECT count(*) FROM recipe_ingredients)::int AS ingredients,(SELECT count(*) FROM recipe_steps)::int AS steps,(SELECT count(*) FROM meal_plan_items)::int AS meal_plan"); res.json({ok:true,...q.rows[0]}); }
+  try { const q=await pool.query("SELECT (SELECT count(*) FROM recipes)::int AS recipes,(SELECT count(*) FROM recipe_ingredients)::int AS ingredients,(SELECT count(*) FROM recipe_steps)::int AS steps,(SELECT count(*) FROM meal_plan_items)::int AS meal_plan,(SELECT count(*) FROM recipes r WHERE NOT EXISTS (SELECT 1 FROM recipe_ingredients i WHERE i.recipe_id=r.id))::int AS emptyIngredientRecipes"); res.json({ok:true,...q.rows[0]}); }
   catch(e){res.status(503).json({ok:false,error:e.message});}
 });
 app.get("/api/recipes",async(req,res)=>{
