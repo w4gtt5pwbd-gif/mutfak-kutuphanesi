@@ -66,12 +66,13 @@ function showSession(session) {
   $("signout").classList.toggle("hidden",!session);
   if (session) loadRecipes();
 }
-$("login-form").addEventListener("submit", async e => {
-  e.preventDefault();
-  const email = $("email").value.trim();
-  notice("auth-message","Giriş bağlantısı gönderiliyor…");
-  const { error } = await supabase.auth.signInWithOtp({email, options:{emailRedirectTo:location.href, shouldCreateUser:false}});
-  notice("auth-message",error ? error.message : "E-postana giriş bağlantısı gönderdim. Gelen kutunu kontrol et.");
+$("apple-login").addEventListener("click", async () => {
+  notice("auth-message","Apple girişine yönlendiriliyorsun…");
+  const { error } = await supabase.auth.signInWithOAuth({
+    provider:"apple",
+    options:{ redirectTo:location.origin + location.pathname }
+  });
+  if (error) notice("auth-message","Apple girişi başlatılamadı: " + error.message,true);
 });
 $("signout").addEventListener("click", async () => { await supabase.auth.signOut(); showSession(null); });
 supabase.auth.onAuthStateChange((_event,session) => showSession(session));
