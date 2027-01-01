@@ -65,7 +65,7 @@ async function initDatabase() {
   `);
 
   const count = Number((await pool.query("SELECT count(*)::int AS n FROM recipes")).rows[0].n);
-  if (count > 0) return;
+  // Re-run idempotent seed inserts on startup so any missing rows from the initial import are restored.
   const seedPath = path.join(__dirname,"data","seed.json");
   const seed = JSON.parse(fs.readFileSync(seedPath,"utf8"));
   const client = await pool.connect();
@@ -102,6 +102,31 @@ async function initDatabase() {
     await client.query("ROLLBACK");
     throw error;
   } finally { client.release(); }
+
+  // Apply reviewed ingredient repairs only to recipes that currently have no ingredients.
+  const repairPath = path.join(__dirname,"data","ingredient-repairs.json");
+  if (fs.existsSync(repairPath)) {
+    const repairs = JSON.parse(fs.readFileSync(repairPath,"utf8"));
+    for (const repair of repairs) {
+      const current = await pool.query("SELECT count(*)::int AS n FROM recipe_ingredients WHERE recipe_id=$1",[repair.recipeId]);
+      if (current.rows[0].n > 0) continue;
+      const client = await pool.connect();
+      try {
+        await client.query("BEGIN");
+        for (let i=0;i<repair.ingredients.length;i++) {
+          const [name,amount,unit] = repair.ingredients[i];
+          await client.query("INSERT INTO recipe_ingredients(recipe_id,name,amount,unit,sort_order) VALUES($1,$2,$3,$4,$5)",[repair.recipeId,name,amount,unit,i]);
+        }
+        if (repair.sourceNote) {
+          await client.query("UPDATE recipes SET notes=CASE WHEN notes='' THEN $2 ELSE notes || E'\\n' || $2 END,updated_at=now() WHERE id=$1",[repair.recipeId,repair.sourceNote]);
+        }
+        await client.query("COMMIT");
+      } catch (error) {
+        await client.query("ROLLBACK");
+        throw error;
+      } finally { client.release(); }
+    }
+  }
 }
 
 function sourceKey(raw="") {
