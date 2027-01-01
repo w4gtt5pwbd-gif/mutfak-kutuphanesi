@@ -1,0 +1,277 @@
+[
+  {
+    "recipeId": "a0646459-2370-4a1b-b23a-bca3cefce937",
+    "sourceNote": "1 porsiyon için temel ölçülerle düzenlendi; video bağlantısının açıklamasında doğrulanabilir ölçü listesi bulunamadı, bu nedenle miktarlar yaklaşık başlangıç ölçüsüdür.",
+    "ingredients": [
+      [
+        "Yumurta",
+        "2",
+        "adet"
+      ],
+      [
+        "Hindi füme",
+        "2",
+        "dilim"
+      ],
+      [
+        "Kaşar veya eriyen peynir",
+        "30",
+        "g"
+      ],
+      [
+        "Tereyağı",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ],
+      [
+        "Karabiber",
+        "damak tadına göre",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "70e53130-fd3c-4071-9d3f-2dd06175f107",
+    "sourceNote": "Barbunya pilaki için Arda Türkmen'in yayımlanmış tarifindeki malzeme listesi esas alındı; kaynak video ile birebir aynı tarif olduğu doğrulanamadı.",
+    "ingredients": [
+      [
+        "Taze barbunya",
+        "500",
+        "g"
+      ],
+      [
+        "Zeytinyağı",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Kuru soğan",
+        "1",
+        "adet"
+      ],
+      [
+        "Domates salçası",
+        "1 tepeleme tatlı kaşığı",
+        ""
+      ],
+      [
+        "Havuç",
+        "1",
+        "adet"
+      ],
+      [
+        "Patates",
+        "1",
+        "adet"
+      ],
+      [
+        "Sarımsak",
+        "3",
+        "diş"
+      ],
+      [
+        "Domates",
+        "1 büyük",
+        "adet"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ],
+      [
+        "Karabiber",
+        "damak tadına göre",
+        ""
+      ],
+      [
+        "Toz şeker",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Defne yaprağı",
+        "1",
+        "adet"
+      ],
+      [
+        "Su",
+        "3",
+        "su bardağı"
+      ],
+      [
+        "Maydanoz",
+        "üzeri için",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "f258cec7-4b33-4ef8-80af-95a034e37bf2",
+    "sourceNote": "Zeytinyağlı bezelye için yayımlanmış standart tarif ölçüleri kullanıldı; kaynak videonun yorumlarında verilen özel ölçüler doğrulanamadı.",
+    "ingredients": [
+      [
+        "Bezelye",
+        "1",
+        "kg"
+      ],
+      [
+        "Kuru soğan",
+        "2",
+        "adet"
+      ],
+      [
+        "Ayçiçek yağı veya zeytinyağı",
+        "3/4",
+        "çay bardağı"
+      ],
+      [
+        "Toz şeker",
+        "3",
+        "adet küp"
+      ],
+      [
+        "Tuz",
+        "1,5",
+        "çay kaşığı"
+      ],
+      [
+        "Su",
+        "1,5",
+        "su bardağı"
+      ],
+      [
+        "Dereotu",
+        "1",
+        "demet"
+      ]
+    ]
+  },
+  {
+    "recipeId": "7f600fcf-9962-46ec-8124-98f670b6a250",
+    "sourceNote": "Karamelize soğanlı patates salatası için yayımlanmış tarifteki malzeme listesi esas alındı; kaynak videodaki birebir ölçüler ayrıca doğrulanamadı.",
+    "ingredients": [
+      [
+        "Patates",
+        "4",
+        "adet orta boy"
+      ],
+      [
+        "Kuru soğan veya mor soğan",
+        "2",
+        "adet"
+      ],
+      [
+        "Kornişon turşu",
+        "5-6",
+        "adet"
+      ],
+      [
+        "Konserve mısır",
+        "1",
+        "küçük kase"
+      ],
+      [
+        "Maydanoz",
+        "1/2",
+        "demet"
+      ],
+      [
+        "Dereotu",
+        "1/2",
+        "demet"
+      ],
+      [
+        "Zeytinyağı",
+        "6",
+        "yemek kaşığı"
+      ],
+      [
+        "Süzme yoğurt",
+        "5",
+        "yemek kaşığı"
+      ],
+      [
+        "Mayonez",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Hardal",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Sarımsak",
+        "2",
+        "diş"
+      ],
+      [
+        "Limon suyu",
+        "1",
+        "tatlı kaşığı"
+      ],
+      [
+        "Tuz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1/2",
+        "çay kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "0704ee92-162c-4622-9a13-56ea8535fba8",
+    "sourceNote": "Spaghetti aglio e olio için yayımlanmış temel malzeme listesi kullanıldı. Kaynak videonun özel sarımsak tekniği korunmalı; tam ölçüler video açıklamasında değil, üreticinin Substack sayfasında olduğu belirtiliyor.",
+    "ingredients": [
+      [
+        "Spagetti",
+        "200",
+        "g"
+      ],
+      [
+        "Sarımsak",
+        "4",
+        "diş"
+      ],
+      [
+        "Zeytinyağı",
+        "4",
+        "yemek kaşığı"
+      ],
+      [
+        "Pul biber",
+        "1",
+        "çay kaşığı (isteğe bağlı)"
+      ],
+      [
+        "Tuz",
+        "makarna suyuna",
+        ""
+      ],
+      [
+        "Makarna suyu",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Maydanoz",
+        "üzeri için",
+        ""
+      ],
+      [
+        "Parmesan",
+        "isteğe bağlı",
+        ""
+      ]
+    ]
+  }
+]
