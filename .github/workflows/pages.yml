@@ -1,4 +1,5 @@
 name: Deploy Mutfak Kutuphanesi
+# Enable Pages from the Actions workflow when needed
 on:
   push:
     branches: [main]
