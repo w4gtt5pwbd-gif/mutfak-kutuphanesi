@@ -127,6 +127,12 @@ async function initDatabase() {
       } finally { client.release(); }
     }
   }
+  // Reviewed image repair: replace the unrelated generated image for this recipe.
+  await pool.query(
+    "UPDATE recipes SET image_url=$2,updated_at=now() WHERE id=$1 AND image_url IS DISTINCT FROM $2",
+    ["d9469769-5ead-415b-ad14-a15840504eb1","https://cdn.bakedbree.com/uploads/2025/06/a-cheese_crisps-feature-1-500x500.jpeg"]
+  );
+
 }
 
 function sourceKey(raw="") {
