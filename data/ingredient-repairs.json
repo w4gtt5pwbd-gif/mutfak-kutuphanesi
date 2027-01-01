@@ -3888,5 +3888,51 @@
         "yemek kaşığı kıyılmış"
       ]
     ]
+  },
+  {
+    "recipeId": "feebefd6-9843-4fd3-9780-fc887ee38dea",
+    "sourceNote": "Döner için aynı arşivdeki diğer döner kaydının temel marine malzemeleri kullanıldı; bu Instagram videosunun özel ölçüleri doğrulanamadı.",
+    "ingredients": [
+      [
+        "Dana antrikot veya dönerlik et",
+        "600",
+        "g"
+      ],
+      [
+        "Kuru soğan",
+        "1",
+        "adet"
+      ],
+      [
+        "Süt",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Yoğurt",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Zeytinyağı",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Tuz",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1/2",
+        "çay kaşığı"
+      ],
+      [
+        "Kekik",
+        "1",
+        "çay kaşığı"
+      ]
+    ]
   }
 ]
