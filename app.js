@@ -2,11 +2,9 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.121.0";
 
 const SUPABASE_URL = "https://uifcfvfowzhegpdrodxv.supabase.co";
 const SUPABASE_KEY = "sb_publishable_g7GI3Abm7_v0W3a4CHYa8g_rtil5iRB";
-const OWNER_EMAIL = "baskahesabi1010@gmail.com";
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const $ = (id) => document.getElementById(id);
-const auth = $("auth"), library = $("library");
 let allRecipes = [];
 
 function notice(id, text, error=false) {
@@ -57,30 +55,6 @@ async function loadRecipes() {
   if (error) { notice("status","Tarifler yüklenemedi: " + error.message,true); return; }
   allRecipes = data || []; notice("status",""); render();
 }
-async function refreshSession() {
-  const { data:{session} } = await supabase.auth.getSession();
-  showSession(session);
-}
-function showSession(session) {
-  auth.classList.toggle("hidden",!!session);
-  library.classList.toggle("hidden",!session);
-  $("signout").classList.toggle("hidden",!session);
-  if (session) loadRecipes();
-}
-$("email-login").addEventListener("click", async () => {
-  notice("auth-message","Giriş bağlantısı gönderiliyor…");
-  const { error } = await supabase.auth.signInWithOtp({
-    email: OWNER_EMAIL,
-    options: {
-      shouldCreateUser: true,
-      emailRedirectTo: location.href.split("#")[0]
-    }
-  });
-  if (error) notice("auth-message","Bağlantı gönderilemedi: " + error.message,true);
-  else notice("auth-message",OWNER_EMAIL + " adresine giriş bağlantısı gönderildi. Gelen kutunu kontrol et.");
-});
-$("signout").addEventListener("click", async () => { await supabase.auth.signOut(); showSession(null); });
-supabase.auth.onAuthStateChange((_event,session) => showSession(session));
 $("search").addEventListener("input",render);
 $("category").addEventListener("change",render);
 $("add-open").addEventListener("click",()=>$("add-dialog").showModal());
@@ -131,5 +105,5 @@ $("recipes").addEventListener("click",async e => {
     else { menu.textContent="Menüye eklendi ✓"; setTimeout(()=>menu.textContent="Menüye ekle",1600); }
   }
 });
-refreshSession();
+loadRecipes();
 if ("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
