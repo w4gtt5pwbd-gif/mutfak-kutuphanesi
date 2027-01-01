@@ -273,5 +273,213 @@
         ""
       ]
     ]
+  },
+  {
+    "recipeId": "8125b959-3c4f-4d3d-a5a2-1d8e27937dab",
+    "sourceNote": "Bu kaydın YouTube Shorts açıklamasında verilen malzeme listesi esas alındı.",
+    "ingredients": [
+      [
+        "Süt",
+        "500",
+        "ml"
+      ],
+      [
+        "Krema",
+        "50",
+        "ml"
+      ],
+      [
+        "Yumurta",
+        "5",
+        "adet"
+      ],
+      [
+        "Yumurta sarısı",
+        "1",
+        "adet"
+      ],
+      [
+        "Toz şeker",
+        "120",
+        "g"
+      ],
+      [
+        "Vanilya",
+        "1",
+        "paket veya özüt"
+      ],
+      [
+        "Karamel için toz şeker",
+        "80",
+        "g"
+      ],
+      [
+        "Su",
+        "20",
+        "ml"
+      ],
+      [
+        "Sıcak su",
+        "20",
+        "ml"
+      ],
+      [
+        "Limon suyu",
+        "birkaç damla",
+        ""
+      ]
+    ]
+  },
+  {
+    "recipeId": "95e222fc-e25e-445b-8f2c-e28a0a0d6a16",
+    "sourceNote": "Beef Stroganoff için yayımlanmış klasik tarif ölçüleri kullanıldı; kaynak videonun birebir ölçüleri ayrıca doğrulanamadı.",
+    "ingredients": [
+      [
+        "Dana bonfile",
+        "500",
+        "g"
+      ],
+      [
+        "Kuru soğan",
+        "2",
+        "adet orta boy"
+      ],
+      [
+        "Sıvı yağ",
+        "1/2",
+        "çay bardağı"
+      ],
+      [
+        "Un",
+        "3",
+        "yemek kaşığı"
+      ],
+      [
+        "Karabiber",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Domates püresi",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Et suyu",
+        "1/2",
+        "su bardağı"
+      ],
+      [
+        "Krema",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Yoğurt kaymağı",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Tuz",
+        "2",
+        "çay kaşığı"
+      ],
+      [
+        "Defne yaprağı",
+        "1",
+        "adet"
+      ],
+      [
+        "Kültür mantarı",
+        "15",
+        "adet"
+      ],
+      [
+        "Sarımsak",
+        "2",
+        "diş"
+      ],
+      [
+        "Hardal",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Salatalık turşusu",
+        "5",
+        "adet"
+      ],
+      [
+        "Maydanoz",
+        "1",
+        "tatlı kaşığı"
+      ]
+    ]
+  },
+  {
+    "recipeId": "a13b2b1b-36d6-4173-bd18-d8d07b534315",
+    "sourceNote": "Yalancı kelle paça için yayımlanmış tariflerdeki ortak malzeme listesi esas alındı; kaynak videonun ölçüleri ayrıca doğrulanamadı.",
+    "ingredients": [
+      [
+        "Et suyu",
+        "2",
+        "su bardağı"
+      ],
+      [
+        "Haşlanmış ve didiklenmiş et",
+        "1",
+        "su bardağı"
+      ],
+      [
+        "Su",
+        "2",
+        "su bardağı"
+      ],
+      [
+        "Un",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Yoğurt",
+        "2",
+        "yemek kaşığı"
+      ],
+      [
+        "Yumurta sarısı",
+        "1",
+        "adet"
+      ],
+      [
+        "Sarımsak",
+        "2",
+        "diş"
+      ],
+      [
+        "Tereyağı",
+        "1",
+        "yemek kaşığı"
+      ],
+      [
+        "Sirke",
+        "2,5",
+        "yemek kaşığı"
+      ],
+      [
+        "Limon suyu",
+        "1/2",
+        "adet limon"
+      ],
+      [
+        "Pul biber",
+        "1",
+        "çay kaşığı"
+      ],
+      [
+        "Tuz",
+        "damak tadına göre",
+        ""
+      ]
+    ]
   }
 ]
