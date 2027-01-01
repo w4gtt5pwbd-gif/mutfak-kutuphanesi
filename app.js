@@ -2,7 +2,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.121.0";
 
 const SUPABASE_URL = "https://uifcfvfowzhegpdrodxv.supabase.co";
 const SUPABASE_KEY = "sb_publishable_g7GI3Abm7_v0W3a4CHYa8g_rtil5iRB";
-const OWNER_EMAIL = "hesabi1010@gmail.com";
+const OWNER_EMAIL = "baskahesabi1010@gmail.com";
 const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
 
 const $ = (id) => document.getElementById(id);
