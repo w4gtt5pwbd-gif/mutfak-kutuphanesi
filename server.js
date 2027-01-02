@@ -236,42 +236,58 @@ app.post("/api/meal-plan",async(req,res)=>{
     res.json({ok:true});
   }catch(e){res.status(400).json({error:e.message||"Menü güncellenemedi."});}
 });
-function decodeHtml(s=""){return s.replace(/&amp;/g,"&").replace(/&#x27;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,"<").replace(/&gt;/g,">");}
+function decodeHtml(s=""){return s.replace(/&amp;/g,"&").replace(/&#x27;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));}
 function meta(html,key){const tags=html.match(/<meta\b[^>]*>/gi)||[];for(const tag of tags){const name=tag.match(/(?:property|name)=["']([^"']+)["']/i)?.[1];if(name===key)return decodeHtml(tag.match(/content=["']([^"']*)["']/i)?.[1]||"");}return "";}
+function cleanCaptionXml(xml=""){return [...xml.matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/gi)].map(m=>decodeHtml(m[1].replace(/<[^>]+>/g," "))).join(" ").replace(/\s+/g," ").trim();}
+async function getYouTubeContent(id){
+  const watchUrl="https://www.youtube.com/watch?v="+id;
+  const r=await fetch(watchUrl,{signal:AbortSignal.timeout(12000),headers:{"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/122 Safari/537.36","Accept-Language":"tr-TR,tr;q=0.9,en;q=0.8"}});
+  if(!r.ok)throw new Error("YouTube sayfasına erişilemedi ("+r.status+").");
+  const html=await r.text();
+  const raw=html.match(/ytInitialPlayerResponse\s*=\s*(\{[\s\S]*?\})\s*;\s*(?:var\s|<\/script)/)?.[1];
+  let player={};try{player=raw?JSON.parse(raw):{};}catch{}
+  const details=player.videoDetails||{};
+  const captionTracks=player.captions?.playerCaptionsTracklistRenderer?.captionTracks||[];
+  const track=captionTracks.find(x=>/^tr(?:-|$)/i.test(x.languageCode||""))||captionTracks.find(x=>x.kind!=="asr")||captionTracks[0];
+  let transcript="";
+  if(track?.baseUrl){
+    try{const cr=await fetch(track.baseUrl,{signal:AbortSignal.timeout(10000),headers:{"User-Agent":"Mozilla/5.0"}});if(cr.ok)transcript=cleanCaptionXml(await cr.text());}catch{}
+  }
+  return {title:details.title||"",description:details.shortDescription||"",transcript,author:details.author||""};
+}
+function parseRecipeText(text){
+  const lines=text.replace(/\r/g,"").split(/\n|(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9])/).map(x=>x.replace(/^[\s•\-–—*]+/,"").trim()).filter(x=>x.length>2);
+  const ingredientLines=lines.filter(x=>x.length<150&&(/^\d+(?:[.,/]\d+)?\s*(?:g|gr|kg|ml|l|adet|tane|diş|paket|kaşık|bardak|su bardağı|çay bardağı|yemek kaşığı|tatlı kaşığı)/i.test(x)||/^(bir|yarım|çeyrek|birkaç)\s+(?:adet|tutam|diş|su bardağı|yemek kaşığı|çay kaşığı|paket)/i.test(x)));
+  const ingredients=ingredientLines.map(line=>{const m=line.match(/^((?:\d+(?:[.,/]\d+)?|yarım|çeyrek|birkaç|bir)\s*(?:adet|tane|diş|paket|kutu|su bardağı|çay bardağı|yemek kaşığı|tatlı kaşığı|çay kaşığı|bardak|gram|gr|kg|ml|litre|demet|tutam)?)\s+(.+)$/i);return m?{amount:m[1],unit:"",name:m[2].replace(/[.,;:]+$/,"")}:{amount:"",unit:"",name:line};}).filter(x=>x.name);
+  const stepLines=lines.filter(x=>x.length>18&&/(ekle|karıştır|doğra|koy|pişir|haşla|kavur|beklet|ısıt|çırp|süz|servis|üzerine|ardından|sonra|fırın|dök|hazırla|yoğur|açın|alın|katın|çevir)/i.test(x)&&!ingredientLines.includes(x));
+  const steps=stepLines.slice(0,18).map(instruction=>({instruction}));
+  return {ingredients:ingredients.slice(0,35),steps};
+}
 app.post("/api/import",async(req,res)=>{
   const url=String(req.body?.url||"").trim();
   if(!/^https?:\/\//i.test(url))return res.status(400).json({error:"Geçerli bir bağlantı gir."});
-  let title="",description="",imageUrl="",platform="Web",youtubeId="";
+  let title="",description="",imageUrl="",platform="Web",youtubeId="",transcript="";
   if(/youtube\.com|youtu\.be/i.test(url))platform="YouTube";
   else if(/instagram\.com/i.test(url))platform="Instagram";
   else if(/tiktok\.com/i.test(url))platform="TikTok";
   if(platform==="YouTube"){
-    try{
-      const u=new URL(url),host=u.hostname.toLowerCase().replace(/^www\./,""),parts=u.pathname.split("/").filter(Boolean);
-      youtubeId=host==="youtu.be"?parts[0]:(u.searchParams.get("v")||(["shorts","embed","live"].includes(parts[0]||"")?parts[1]:""));
-      if(youtubeId && !/^[A-Za-z0-9_-]{11}$/.test(youtubeId))youtubeId="";
-    }catch{}
+    try{const u=new URL(url),host=u.hostname.toLowerCase().replace(/^www\./,""),parts=u.pathname.split("/").filter(Boolean);youtubeId=host==="youtu.be"?parts[0]:(u.searchParams.get("v")||(["shorts","embed","live"].includes(parts[0]||"")?parts[1]:""));if(youtubeId&&!/^[A-Za-z0-9_-]{11}$/.test(youtubeId))youtubeId="";}catch{}
     if(youtubeId){
-      const canonical="https://www.youtube.com/watch?v="+youtubeId;
-      try{
-        const endpoint="https://www.youtube.com/oembed?url="+encodeURIComponent(canonical)+"&format=json";
-        const r=await fetch(endpoint,{signal:AbortSignal.timeout(9000),headers:{"User-Agent":"Mozilla/5.0"}});
-        if(r.ok){const d=await r.json();title=d.title||"";imageUrl=d.thumbnail_url||"";description=d.author_name?("Kaynak: "+d.author_name):"";}
-      }catch{}
+      try{const content=await getYouTubeContent(youtubeId);title=content.title;description=content.description||"";transcript=content.transcript||"";}catch(e){console.warn("YouTube content extraction:",e.message);}
+      try{const canonical="https://www.youtube.com/watch?v="+youtubeId;const r=await fetch("https://www.youtube.com/oembed?url="+encodeURIComponent(canonical)+"&format=json",{signal:AbortSignal.timeout(7000),headers:{"User-Agent":"Mozilla/5.0"}});if(r.ok){const d=await r.json();title=title||d.title||"";imageUrl=d.thumbnail_url||"";}}catch{}
       if(!imageUrl)imageUrl="https://i.ytimg.com/vi/"+youtubeId+"/hqdefault.jpg";
     }
   }else{
     let endpoint="";
     if(platform==="TikTok")endpoint="https://www.tiktok.com/oembed?url="+encodeURIComponent(url);
-    if(endpoint){
-      try{const r=await fetch(endpoint,{signal:AbortSignal.timeout(9000),headers:{"User-Agent":"Mozilla/5.0"}});if(r.ok){const d=await r.json();title=d.title||"";imageUrl=d.thumbnail_url||"";description=d.author_name?("Kaynak: "+d.author_name):"";}}catch{}
-    }
-    if(platform==="Instagram"||!title||!imageUrl){
-      try{const r=await fetch(url,{signal:AbortSignal.timeout(7000),headers:{"User-Agent":"Mozilla/5.0 (compatible; RecipeArchive/1.0)","Accept":"text/html"}});if(r.ok){const html=await r.text();title=title||meta(html,"og:title")||meta(html,"twitter:title");description=description||meta(html,"og:description")||meta(html,"description");imageUrl=imageUrl||meta(html,"og:image")||meta(html,"twitter:image");}}catch{}
-    }
+    if(endpoint){try{const r=await fetch(endpoint,{signal:AbortSignal.timeout(9000),headers:{"User-Agent":"Mozilla/5.0"}});if(r.ok){const d=await r.json();title=d.title||"";imageUrl=d.thumbnail_url||"";description=d.author_name?("Kaynak: "+d.author_name):"";}}catch{}}
+    if(platform==="Instagram"||!title||!imageUrl){try{const r=await fetch(url,{signal:AbortSignal.timeout(7000),headers:{"User-Agent":"Mozilla/5.0 (compatible; RecipeArchive/1.0)","Accept":"text/html"}});if(r.ok){const html=await r.text();title=title||meta(html,"og:title")||meta(html,"twitter:title");description=description||meta(html,"og:description")||meta(html,"description");imageUrl=imageUrl||meta(html,"og:image")||meta(html,"twitter:image");}}catch{}}
   }
-  if(!title){try{const u=new URL(url);const id=u.pathname.split("/").filter(Boolean).pop();title=platform==="Instagram"?"Instagram tarifi":platform==="YouTube"?"YouTube tarifi · "+(youtubeId||id||"video"):platform==="TikTok"?"TikTok tarifi":decodeURIComponent(id||u.hostname).replace(/[-_]/g," ");}catch{title="Kaydedilen tarif";}}
-  res.json({title,description:description.slice(0,1500),category:"Diğer",tags:[],imageUrl,sourceUrl:url,mediaType:"Video",ingredients:[],steps:[],sourcePlatform:platform});
+  const sourceText=[description,transcript].filter(Boolean).join("\n");
+  const parsed=platform==="YouTube"?parseRecipeText(sourceText):{ingredients:[],steps:[]};
+  if(!title){try{const u=new URL(url),id=u.pathname.split("/").filter(Boolean).pop();title=platform==="Instagram"?"Instagram tarifi":platform==="YouTube"?"YouTube tarifi · "+(youtubeId||id||"video"):platform==="TikTok"?"TikTok tarifi":decodeURIComponent(id||u.hostname).replace(/[-_]/g," ");}catch{title="Kaydedilen tarif";}}
+  const usableDescription=description||(transcript?transcript.slice(0,1500):"");
+  res.json({title,description:usableDescription.slice(0,1500),category:"Diğer",tags:[],imageUrl,sourceUrl:url,mediaType:"Video",ingredients:parsed.ingredients,steps:parsed.steps,sourcePlatform:platform,transcriptAvailable:!!transcript,extractionNote:transcript?"YouTube altyazısı/açıklaması tarandı.":"Bu videoda erişilebilir altyazı bulunamadı; açıklama alanı kontrol edildi."});
 });
 
 app.use(express.static(path.join(__dirname,"dist"),{maxAge:"1h"}));
