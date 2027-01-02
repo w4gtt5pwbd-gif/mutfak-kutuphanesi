@@ -261,13 +261,14 @@ app.post("/api/import",async(req,res)=>{
       if(!imageUrl)imageUrl="https://i.ytimg.com/vi/"+youtubeId+"/hqdefault.jpg";
     }
   }else{
-    try{
-      let endpoint="";
-      if(platform==="TikTok")endpoint="https://www.tiktok.com/oembed?url="+encodeURIComponent(url);
-      if(endpoint){const r=await fetch(endpoint,{signal:AbortSignal.timeout(9000),headers:{"User-Agent":"Mozilla/5.0"}});if(r.ok){const d=await r.json();title=d.title||"";imageUrl=d.thumbnail_url||"";description=d.author_name?("Kaynak: "+d.author_name):"";}}
-      if(platform==="Instagram"||!title||!imageUrl){
-        try{const r=await fetch(url,{signal:AbortSignal.timeout(7000),headers:{"User-Agent":"Mozilla/5.0 (compatible; RecipeArchive/1.0)","Accept":"text/html"}});if(r.ok){const html=await r.text();title=title||meta(html,"og:title")||meta(html,"twitter:title");description=description||meta(html,"og:description")||meta(html,"description");imageUrl=imageUrl||meta(html,"og:image")||meta(html,"twitter:image");}}catch{}
-    }catch{}
+    let endpoint="";
+    if(platform==="TikTok")endpoint="https://www.tiktok.com/oembed?url="+encodeURIComponent(url);
+    if(endpoint){
+      try{const r=await fetch(endpoint,{signal:AbortSignal.timeout(9000),headers:{"User-Agent":"Mozilla/5.0"}});if(r.ok){const d=await r.json();title=d.title||"";imageUrl=d.thumbnail_url||"";description=d.author_name?("Kaynak: "+d.author_name):"";}}catch{}
+    }
+    if(platform==="Instagram"||!title||!imageUrl){
+      try{const r=await fetch(url,{signal:AbortSignal.timeout(7000),headers:{"User-Agent":"Mozilla/5.0 (compatible; RecipeArchive/1.0)","Accept":"text/html"}});if(r.ok){const html=await r.text();title=title||meta(html,"og:title")||meta(html,"twitter:title");description=description||meta(html,"og:description")||meta(html,"description");imageUrl=imageUrl||meta(html,"og:image")||meta(html,"twitter:image");}}catch{}
+    }
   }
   if(!title){try{const u=new URL(url);const id=u.pathname.split("/").filter(Boolean).pop();title=platform==="Instagram"?"Instagram tarifi":platform==="YouTube"?"YouTube tarifi · "+(youtubeId||id||"video"):platform==="TikTok"?"TikTok tarifi":decodeURIComponent(id||u.hostname).replace(/[-_]/g," ");}catch{title="Kaydedilen tarif";}}
   res.json({title,description:description.slice(0,1500),category:"Diğer",tags:[],imageUrl,sourceUrl:url,mediaType:"Video",ingredients:[],steps:[],sourcePlatform:platform});
