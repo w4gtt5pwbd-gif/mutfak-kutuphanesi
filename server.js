@@ -3,6 +3,7 @@ import path from "node:path";
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";
 import { Pool } from "pg";
+import { fetchTranscript } from "youtube-transcript-plus";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
@@ -239,6 +240,30 @@ app.post("/api/meal-plan",async(req,res)=>{
 function decodeHtml(s=""){return s.replace(/&amp;/g,"&").replace(/&#x27;|&#39;/g,"'").replace(/&quot;/g,'"').replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));}
 function meta(html,key){const tags=html.match(/<meta\b[^>]*>/gi)||[];for(const tag of tags){const name=tag.match(/(?:property|name)=["']([^"']+)["']/i)?.[1];if(name===key)return decodeHtml(tag.match(/content=["']([^"']*)["']/i)?.[1]||"");}return "";}
 function cleanCaptionXml(xml=""){return [...xml.matchAll(/<text\b[^>]*>([\s\S]*?)<\/text>/gi)].map(m=>decodeHtml(m[1].replace(/<[^>]+>/g," "))).join(" ").replace(/\s+/g," ").trim();}
+async function getYouTubeTranscript(id){
+  const attempts = ["tr", "tr-TR", undefined];
+  for (const lang of attempts) {
+    try {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 18000);
+      try {
+        const segments = await fetchTranscript(id, {
+          ...(lang ? { lang } : {}),
+          retries: 1,
+          retryDelay: 700,
+          signal: controller.signal,
+          userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/122 Safari/537.36"
+        });
+        const text = (Array.isArray(segments) ? segments : segments?.segments || [])
+          .map(x => String(x.text || "").trim()).filter(Boolean).join(" ").replace(/\\s+/g," ").trim();
+        if (text.length > 20) return text;
+      } finally { clearTimeout(timer); }
+    } catch (error) {
+      console.warn("YouTube transcript library ("+(lang||"auto")+ "):", error.message);
+    }
+  }
+  return "";
+}
 async function getYouTubeContent(id){
   const watchUrl="https://www.youtube.com/watch?v="+id;
   const r=await fetch(watchUrl,{signal:AbortSignal.timeout(12000),headers:{"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/122 Safari/537.36","Accept-Language":"tr-TR,tr;q=0.9,en;q=0.8"}});
@@ -273,7 +298,15 @@ app.post("/api/import",async(req,res)=>{
   if(platform==="YouTube"){
     try{const u=new URL(url),host=u.hostname.toLowerCase().replace(/^www\./,""),parts=u.pathname.split("/").filter(Boolean);youtubeId=host==="youtu.be"?parts[0]:(u.searchParams.get("v")||(["shorts","embed","live"].includes(parts[0]||"")?parts[1]:""));if(youtubeId&&!/^[A-Za-z0-9_-]{11}$/.test(youtubeId))youtubeId="";}catch{}
     if(youtubeId){
-      try{const content=await getYouTubeContent(youtubeId);title=content.title;description=content.description||"";transcript=content.transcript||"";}catch(e){console.warn("YouTube content extraction:",e.message);}
+      try {
+        transcript = await getYouTubeTranscript(youtubeId);
+      } catch (e) { console.warn("YouTube transcript extraction:",e.message); }
+      try {
+        const content = await getYouTubeContent(youtubeId);
+        title = content.title;
+        description = content.description || "";
+        transcript = transcript || content.transcript || "";
+      } catch (e) { console.warn("YouTube metadata extraction:",e.message); }
       try{const canonical="https://www.youtube.com/watch?v="+youtubeId;const r=await fetch("https://www.youtube.com/oembed?url="+encodeURIComponent(canonical)+"&format=json",{signal:AbortSignal.timeout(7000),headers:{"User-Agent":"Mozilla/5.0"}});if(r.ok){const d=await r.json();title=title||d.title||"";imageUrl=d.thumbnail_url||"";}}catch{}
       if(!imageUrl)imageUrl="https://i.ytimg.com/vi/"+youtubeId+"/hqdefault.jpg";
     }
