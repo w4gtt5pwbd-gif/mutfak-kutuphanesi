@@ -240,14 +240,14 @@ function decodeHtml(s=""){return s.replace(/&amp;/g,"&").replace(/&#x27;|&#39;/g
 function meta(html,key){const tags=html.match(/<meta\b[^>]*>/gi)||[];for(const tag of tags){const name=tag.match(/(?:property|name)=["']([^"']+)["']/i)?.[1];if(name===key)return decodeHtml(tag.match(/content=["']([^"']*)["']/i)?.[1]||"");}return "";}
 app.post("/api/import",async(req,res)=>{
   const url=String(req.body?.url||"").trim();
-  if(!/^https?:\\/\\//i.test(url))return res.status(400).json({error:"Geçerli bir bağlantı gir."});
+  if(!/^https?:\/\//i.test(url))return res.status(400).json({error:"Geçerli bir bağlantı gir."});
   let title="",description="",imageUrl="",platform="Web",youtubeId="";
-  if(/youtube\\.com|youtu\\.be/i.test(url))platform="YouTube";
-  else if(/instagram\\.com/i.test(url))platform="Instagram";
-  else if(/tiktok\\.com/i.test(url))platform="TikTok";
+  if(/youtube\.com|youtu\.be/i.test(url))platform="YouTube";
+  else if(/instagram\.com/i.test(url))platform="Instagram";
+  else if(/tiktok\.com/i.test(url))platform="TikTok";
   if(platform==="YouTube"){
     try{
-      const u=new URL(url),host=u.hostname.toLowerCase().replace(/^www\\./,""),parts=u.pathname.split("/").filter(Boolean);
+      const u=new URL(url),host=u.hostname.toLowerCase().replace(/^www\./,""),parts=u.pathname.split("/").filter(Boolean);
       youtubeId=host==="youtu.be"?parts[0]:(u.searchParams.get("v")||(["shorts","embed","live"].includes(parts[0]||"")?parts[1]:""));
       if(youtubeId && !/^[A-Za-z0-9_-]{11}$/.test(youtubeId))youtubeId="";
     }catch{}
@@ -267,7 +267,6 @@ app.post("/api/import",async(req,res)=>{
       if(endpoint){const r=await fetch(endpoint,{signal:AbortSignal.timeout(9000),headers:{"User-Agent":"Mozilla/5.0"}});if(r.ok){const d=await r.json();title=d.title||"";imageUrl=d.thumbnail_url||"";description=d.author_name?("Kaynak: "+d.author_name):"";}}
       if(platform==="Instagram"||!title||!imageUrl){
         try{const r=await fetch(url,{signal:AbortSignal.timeout(7000),headers:{"User-Agent":"Mozilla/5.0 (compatible; RecipeArchive/1.0)","Accept":"text/html"}});if(r.ok){const html=await r.text();title=title||meta(html,"og:title")||meta(html,"twitter:title");description=description||meta(html,"og:description")||meta(html,"description");imageUrl=imageUrl||meta(html,"og:image")||meta(html,"twitter:image");}}catch{}
-      }
     }catch{}
   }
   if(!title){try{const u=new URL(url);const id=u.pathname.split("/").filter(Boolean).pop();title=platform==="Instagram"?"Instagram tarifi":platform==="YouTube"?"YouTube tarifi · "+(youtubeId||id||"video"):platform==="TikTok"?"TikTok tarifi":decodeURIComponent(id||u.hostname).replace(/[-_]/g," ");}catch{title="Kaydedilen tarif";}}
